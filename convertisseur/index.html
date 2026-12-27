@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d'unités et de devises – TP Programmation Web</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="container">
+      <a class="back-link" href="../index.html">← Retour à l'accueil</a>
+      <h1>Convertisseur</h1>
+      <p>Longueur, masse, température et devises (TND, EUR, USD, GBP).</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="converter-card" aria-label="Convertisseur">
+      <div class="field">
+        <label for="category">Catégorie</label>
+        <select id="category">
+          <option value="length">Longueur</option>
+          <option value="mass">Masse</option>
+          <option value="temperature">Température</option>
+          <option value="currency">Devises</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="value-input">Valeur à convertir</label>
+        <input id="value-input" type="text" inputmode="decimal" placeholder="Ex : 100" value="1">
+      </div>
+
+      <div class="units-row">
+        <div class="field">
+          <label for="from-unit">De</label>
+          <select id="from-unit"></select>
+        </div>
+
+        <button id="swap-btn" type="button" class="swap-btn" title="Inverser les unités" aria-label="Inverser les unités">⇄</button>
+
+        <div class="field">
+          <label for="to-unit">Vers</label>
+          <select id="to-unit"></select>
+        </div>
+      </div>
+
+      <p id="error-msg" class="error-msg" role="alert" aria-live="polite"></p>
+
+      <div class="result-box" aria-live="polite">
+        <span class="result-label">Résultat</span>
+        <p id="result-value" class="result-value">—</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Projet 4 – Convertisseur · ESEN La Manouba</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
